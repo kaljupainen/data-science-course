@@ -46,7 +46,7 @@ X_test_scaled = scaler.transform(X_test)
 # Crear perceptrón
 modelo = Perceptron(
     max_iter=1000,
-    eta0=0.01,
+    eta0=0.1,
     random_state=42
 )
 
